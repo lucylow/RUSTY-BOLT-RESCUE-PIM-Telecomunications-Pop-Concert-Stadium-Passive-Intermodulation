@@ -27,6 +27,11 @@ Players must learn to examine evidence, calculate frequencies, interpret spectru
 
 > This project aims to make the invisible world of radio-frequency engineering understandable, interactive, and fun.
 
+
+![](https://github.com/lucylow/RUSTY-BOLT-RESCUE-PIM-Telecomunications-Pop-Concert-Stadium-Passive-Intermodulation/blob/main/7.png?raw=true)
+
+![](https://github.com/lucylow/RUSTY-BOLT-RESCUE-PIM-Telecomunications-Pop-Concert-Stadium-Passive-Intermodulation/blob/main/3.png?raw=true)
+
 ---
 
 # TABLE OF CONTENTS
